@@ -1,0 +1,46 @@
+<resources>
+    <string name="app_name">Helping Families Reunite</string>
+    <string name="login">Login</string>
+    <string name="register">Sign Up</string>
+    <string name="email">Email</string>
+    <string name="password">Password</string>
+    <string name="forgot_password">Forgot Password?</string>
+    <string name="guest_login">Continue as Guest</string>
+    <string name="full_name">Full Name</string>
+    <string name="phone">Phone Number</string>
+    <string name="welcome_back">Welcome Back!</string>
+    <string name="create_account">Create Account</string>
+    <string name="sign_in_desc">Please sign in to continue</string>
+    <string name="register_desc">Join us to help the community</string>
+    
+    <!-- Roles -->
+    <string name="dashboard_public">Public Dashboard</string>
+    <string name="dashboard_family">Family Dashboard</string>
+    <string name="dashboard_admin">Admin Dashboard</string>
+    
+    <!-- Reporting -->
+    <string name="add_report">Report Missing Person</string>
+    <string name="missing_name">Name</string>
+    <string name="age">Age</string>
+    <string name="last_seen">Last Seen Location</string>
+    <string name="description">Description</string>
+    
+    <!-- Placeholders -->
+    <string name="lorem_ipsum">Lorem ipsum dolor sit amet...</string>
+    <string name="splash_desc">Helping Families reunite.</string>
+    <!-- Arrays -->
+    <string-array name="gender_array">
+        <item>Male</item>
+        <item>Female</item>
+        <item>Other</item>
+    </string-array>
+
+    <string-array name="disability_array">
+        <item>Autism</item>
+        <item>Hearing Impairment</item>
+        <item>Visual Impairment</item>
+        <item>Physical Disability</item>
+        <item>Intellectual Disability</item>
+        <item>Other</item>
+    </string-array>
+</resources>

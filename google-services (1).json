@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1073924782768",
+    "project_id": "handicapedfinderapp",
+    "storage_bucket": "handicapedfinderapp.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1073924782768:android:de25c85545425d889cd975",
+        "android_client_info": {
+          "package_name": "com.example.handicapedfinderapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA7ghoBoymPu5SQS15nkL9VLXnkQYBWwHQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
